@@ -5,6 +5,7 @@ ENTRY = "Tonight I'll go to bed early, I promise myself, hitting snooze for the 
 
 def main():
     assert 1 <= len(ENTRY) <= 240
+    assert ENTRY.count(".") == 1 and "\n" not in ENTRY
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
