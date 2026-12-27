@@ -46,3 +46,10 @@ C (#5 chair shirt):
 Beats C1 on C4 (everyone, not just chairdrobe owners) and B1 on C1 (the
 early-night promise is exactly the lie that gets you through the day).
 One sentence, check length in test.
+
+## Final quality gate (reviser, 2026-12-27)
+Re-scored winner vs rubric: C1 5 (early-bed promise is the day-carrying lie),
+C2 5 (third snooze, eleven minutes, toast), C3 5 (plain voice), C4 5
+(universal morning maths), C5 5 (one breath, 154/240 chars, 1 sentence).
+Weakest point checked: none below 5; line kept unchanged. main.py now also
+asserts exactly one period and no newline, so the gate cannot silently break.
